@@ -4,14 +4,18 @@
   "description": "Get every new pump.fun token as it launches: name, ticker, market cap, curve progress and creator, as a CLI with --watch or a Node library. Powered by memecoinapi.com.",
   "type": "module",
   "main": "index.js",
-  "exports": "./index.js",
+  "exports": {
+    "types": "./index.d.ts",
+    "import": "./index.js"
+  },
   "bin": {
     "pumpfun-new-tokens": "cli.js"
   },
   "files": [
     "index.js",
     "cli.js",
-    "lib"
+    "lib",
+    "index.d.ts"
   ],
   "scripts": {
     "test": "node --test"
@@ -47,5 +51,6 @@
   },
   "bugs": {
     "url": "https://github.com/blixtrade/pumpfun-new-tokens/issues"
-  }
+  },
+  "types": "./index.d.ts"
 }
